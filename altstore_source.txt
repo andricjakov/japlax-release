@@ -1,0 +1,92 @@
+{
+  "name": "Japlax",
+  "subtitle": "Official Japlax beta releases",
+  "description": "The official source for Japlax, featuring the latest beta releases, new features and improvements.",
+  "iconURL": "https://raw.githubusercontent.com/andricjakov/japlax/main/japlax/Assets.xcassets/AppIcon.appiconset/app_icon_light.png",
+  "website": "https://github.com/andricjakov/japlax",
+  "tintColor": "#261251",
+  "featuredApps": [
+    "net.andriq.japlax"
+  ],
+  "apps": [
+    {
+      "name": "Japlax",
+      "subtitle": "Watch. Read. Track.",
+      "tintColor": "#261251",
+      "bundleIdentifier": "net.andriq.japlax",
+      "developerName": "Jakov Andrić",
+      "localizedDescription": "Japlax is an all-in-one anime and manga companion for iPhone and iPad.\n\nFEATURES\n• MyAnimeList integration\n• Anime and manga discovery\n• Watch anime and track your progress\n• Built-in video player with subtitle and audio track selection\n• AirPlay support for compatible videos\n• Storage management\n\nJaplax is currently in beta and is actively being developed.",
+      "iconURL": "https://raw.githubusercontent.com/andricjakov/japlax/main/japlax/Assets.xcassets/AppIcon.appiconset/app_icon_light.png",
+      "category": "entertainment",
+      "beta": true,
+      "screenshots": {
+        "iphone": [
+          "https://is1-ssl.mzstatic.com/image/thumb/E4R1aBCGTG-GV2HIJ-zYTA/1206x2622bb.png"
+        ],
+        "ipad": [
+          {
+            "imageURL": "https://is1-ssl.mzstatic.com/image/thumb/9-2SZOfC2HMDYLWODjNhRA/2732x2048bb.png",
+            "width": 2732,
+            "height": 2048
+          }
+        ]
+      },
+      "versions": [
+        {
+          "version": "0.17.5",
+          "buildVersion": "118",
+          "marketingVersion": "0.17.5 Beta",
+          "localizedDescription": "• Bugfixes and stability improvements.",
+          "date": "2026-12-24",
+          "downloadURL": "https://github.com/andricjakov/japlax/releases/download/v0.17.5-beta/japlax.ipa",
+          "size": 55020573,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "0.17.4",
+          "buildVersion": "117",
+          "marketingVersion": "0.17.4 Beta",
+          "localizedDescription": "• Bugfixes and stability improvements.",
+          "date": "2026-12-22",
+          "downloadURL": "https://github.com/andricjakov/japlax/releases/download/v0.17.4-beta/japlax.ipa",
+          "size": 55040739,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "0.17.3",
+          "buildVersion": "116",
+          "marketingVersion": "0.17.3 Beta",
+          "localizedDescription": "• Small bugfix for iPad search.",
+          "date": "2026-12-22",
+          "downloadURL": "https://github.com/andricjakov/japlax/releases/download/v0.17.3-beta/japlax.ipa",
+          "size": 55115817,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "0.17.2",
+          "buildVersion": "115",
+          "marketingVersion": "0.17.2 Beta",
+          "localizedDescription": "• Various bug fixes and performance improvements.",
+          "date": "2026-12-22T11:57:43Z",
+          "downloadURL": "https://github.com/andricjakov/japlax/releases/download/v0.17.2-beta/japlax.ipa",
+          "size": 55113898,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "0.17.1",
+          "buildVersion": "114",
+          "date": "2026-12-21T23:12:43Z",
+          "downloadURL": "https://github.com/andricjakov/japlax/releases/download/v0.17.1-beta/japlax.ipa",
+          "size": 55096139,
+          "minOSVersion": "17.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [
+          "get-task-allow"
+        ],
+        "privacy": {}
+      }
+    }
+  ]
+}
