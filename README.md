@@ -33,15 +33,11 @@ Built with Swift and SwiftUI, Japlax brings anime discovery, library management 
 - Play videos while they are being downloaded, with a built-in torrent streaming engine.
 - Support for MKV and other compatible video formats through VLC.
 - Switch between available audio and subtitle tracks.
-- Seek through episodes, skip forward or backward, and switch to fullscreen playback.
-- View download progress and playback buffering indicators.
 
 ### AirPlay
 
 - Stream compatible videos to Apple TV and other supported AirPlay receivers.
 - Control playback, seeking, audio tracks, and subtitles from your iPhone or iPad.
-- Automatically prepare an HLS stream after the source video has finished downloading.
-- Continue playback on your device when returning from AirPlay, with playback position and track matching.
 
 AirPlay availability depends on the video codec and receiver. Japlax currently supports H.264 and HEVC for AirPlay preparation and disables AirPlay for AV1 sources. Local VLC playback supports a wider range of formats.
 
@@ -57,7 +53,7 @@ AirPlay availability depends on the video codec and receiver. Japlax currently s
 Japlax is currently in beta and is distributed as an IPA for sideloading.
 
 - **Requirements:** iPhone or iPad running iOS or iPadOS 17.0 or later.
-- **Beta releases:** See the [GitHub Releases](https://github.com/andricjakov/japlax/releases) page when builds are available.
+- **Beta releases:** See the [GitHub Releases](https://github.com/andricjakov/japlax-release/releases) page when builds are available.
 - **AltStore:** Japlax includes an [AltStore source](altstore_source). Add its publicly accessible raw URL to AltStore to discover and install available beta releases.
 
 Beta builds may contain bugs or unfinished features. Compatibility and playback performance can vary depending on the device and video source.
@@ -68,11 +64,9 @@ Beta builds may contain bugs or unfinished features. Compatibility and playback 
 | --- | --- |
 | Swift & SwiftUI | Native app interface and application logic |
 | MyAnimeList & AniList APIs | Library synchronisation, discovery, and title metadata |
-| libtorrent & libtorrentKit | Torrent downloading and streaming |
+| libtorrent | Torrent downloading and streaming |
 | VLCKit | Local video playback |
 | FFmpegKit | HLS remuxing, audio conversion, and subtitle extraction |
-| AVFoundation | HLS playback and AirPlay integration |
-| Network.framework | Local HTTP servers for video and HLS streaming |
 
 ## About media sources
 
